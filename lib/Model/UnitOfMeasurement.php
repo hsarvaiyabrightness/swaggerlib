@@ -191,7 +191,7 @@ class UnitOfMeasurement implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['type'] = isset($data['type']) ? $data['type'] : null;
         $this->container['code'] = isset($data['code']) ? $data['code'] : null;

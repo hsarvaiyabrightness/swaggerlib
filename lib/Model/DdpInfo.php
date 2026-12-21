@@ -177,7 +177,7 @@ class DdpInfo implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['request_id'] = isset($data['request_id']) ? $data['request_id'] : null;
         $this->container['landed_cost'] = isset($data['landed_cost']) ? $data['landed_cost'] : null;

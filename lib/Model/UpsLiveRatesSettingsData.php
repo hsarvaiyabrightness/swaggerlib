@@ -288,7 +288,7 @@ class UpsLiveRatesSettingsData implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['additional_info'] = isset($data['additional_info']) ? $data['additional_info'] : null;
         $this->container['request_option'] = isset($data['request_option']) ? $data['request_option'] : null;

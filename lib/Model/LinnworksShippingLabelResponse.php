@@ -197,7 +197,7 @@ class LinnworksShippingLabelResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['lead_tracking_number'] = isset($data['lead_tracking_number']) ? $data['lead_tracking_number'] : null;
         $this->container['cost'] = isset($data['cost']) ? $data['cost'] : null;

@@ -242,7 +242,7 @@ class ProductDto implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['product_id'] = isset($data['product_id']) ? $data['product_id'] : null;
         $this->container['variant_id'] = isset($data['variant_id']) ? $data['variant_id'] : null;

@@ -212,7 +212,7 @@ class Item implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['item_name'] = isset($data['item_name']) ? $data['item_name'] : null;
         $this->container['product_code'] = isset($data['product_code']) ? $data['product_code'] : null;

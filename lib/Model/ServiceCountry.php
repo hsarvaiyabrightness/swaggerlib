@@ -177,7 +177,7 @@ class ServiceCountry implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['service_name'] = isset($data['service_name']) ? $data['service_name'] : null;
         $this->container['countries'] = isset($data['countries']) ? $data['countries'] : null;

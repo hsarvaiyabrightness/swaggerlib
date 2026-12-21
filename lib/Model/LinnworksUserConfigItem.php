@@ -227,7 +227,7 @@ class LinnworksUserConfigItem implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['list_values'] = isset($data['list_values']) ? $data['list_values'] : null;
         $this->container['value_type'] = isset($data['value_type']) ? $data['value_type'] : null;

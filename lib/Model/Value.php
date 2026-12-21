@@ -177,7 +177,7 @@ class Value implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['source_value'] = isset($data['source_value']) ? $data['source_value'] : null;
         $this->container['destination_value'] = isset($data['destination_value']) ? $data['destination_value'] : null;

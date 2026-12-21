@@ -192,7 +192,7 @@ class OrderShipmentInfoResponseShipment implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['shipper_reference'] = isset($data['shipper_reference']) ? $data['shipper_reference'] : null;
         $this->container['display_id'] = isset($data['display_id']) ? $data['display_id'] : null;

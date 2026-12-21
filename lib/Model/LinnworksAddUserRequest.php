@@ -182,7 +182,7 @@ class LinnworksAddUserRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['email'] = isset($data['email']) ? $data['email'] : null;
         $this->container['linnworks_unique_identifier'] = isset($data['linnworks_unique_identifier']) ? $data['linnworks_unique_identifier'] : null;

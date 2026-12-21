@@ -177,7 +177,7 @@ class LinnworksShippingCancelRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['authorization_token'] = isset($data['authorization_token']) ? $data['authorization_token'] : null;
         $this->container['order_reference'] = isset($data['order_reference']) ? $data['order_reference'] : null;

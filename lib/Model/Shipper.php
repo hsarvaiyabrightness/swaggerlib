@@ -182,7 +182,7 @@ class Shipper implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['name'] = isset($data['name']) ? $data['name'] : null;
         $this->container['shipper_number'] = isset($data['shipper_number']) ? $data['shipper_number'] : null;

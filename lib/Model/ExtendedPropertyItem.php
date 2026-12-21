@@ -187,7 +187,7 @@ class ExtendedPropertyItem implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['property_title'] = isset($data['property_title']) ? $data['property_title'] : null;
         $this->container['property_name'] = isset($data['property_name']) ? $data['property_name'] : null;

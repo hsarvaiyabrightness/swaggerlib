@@ -192,7 +192,7 @@ class LinnworksUserConfigResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['config_status'] = isset($data['config_status']) ? $data['config_status'] : null;
         $this->container['config_stage'] = isset($data['config_stage']) ? $data['config_stage'] : null;

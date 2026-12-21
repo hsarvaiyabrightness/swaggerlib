@@ -277,7 +277,7 @@ class QuoteRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['item_details_list'] = isset($data['item_details_list']) ? $data['item_details_list'] : null;
         $this->container['address_info'] = isset($data['address_info']) ? $data['address_info'] : null;

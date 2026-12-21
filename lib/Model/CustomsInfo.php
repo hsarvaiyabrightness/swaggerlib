@@ -217,7 +217,7 @@ class CustomsInfo implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['customs_certify'] = isset($data['customs_certify']) ? $data['customs_certify'] : null;
         $this->container['customs_signer'] = isset($data['customs_signer']) ? $data['customs_signer'] : null;

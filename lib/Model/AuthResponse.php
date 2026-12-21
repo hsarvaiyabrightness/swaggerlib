@@ -172,7 +172,7 @@ class AuthResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['connection_id'] = isset($data['connection_id']) ? $data['connection_id'] : null;
     }

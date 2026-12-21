@@ -197,7 +197,7 @@ class Event implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['date_time'] = isset($data['date_time']) ? $data['date_time'] : null;
         $this->container['country'] = isset($data['country']) ? $data['country'] : null;

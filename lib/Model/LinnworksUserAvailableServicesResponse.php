@@ -182,7 +182,7 @@ class LinnworksUserAvailableServicesResponse implements ModelInterface, ArrayAcc
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['services'] = isset($data['services']) ? $data['services'] : null;
         $this->container['error_message'] = isset($data['error_message']) ? $data['error_message'] : null;

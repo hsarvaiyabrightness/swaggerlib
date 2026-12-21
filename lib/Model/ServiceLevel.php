@@ -262,7 +262,7 @@ class ServiceLevel implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['service_level_id'] = isset($data['service_level_id']) ? $data['service_level_id'] : null;
         $this->container['service_code'] = isset($data['service_code']) ? $data['service_code'] : null;
