@@ -202,7 +202,7 @@ class Package implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['sequence_number'] = isset($data['sequence_number']) ? $data['sequence_number'] : null;
         $this->container['package_weight'] = isset($data['package_weight']) ? $data['package_weight'] : null;

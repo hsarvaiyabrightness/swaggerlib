@@ -187,7 +187,7 @@ class QuoteResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['quote_id'] = isset($data['quote_id']) ? $data['quote_id'] : null;
         $this->container['parcel_id'] = isset($data['parcel_id']) ? $data['parcel_id'] : null;

@@ -182,7 +182,7 @@ class LinnworksAddUserResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['authorization_token'] = isset($data['authorization_token']) ? $data['authorization_token'] : null;
         $this->container['error_message'] = isset($data['error_message']) ? $data['error_message'] : null;

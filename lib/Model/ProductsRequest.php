@@ -282,7 +282,7 @@ class ProductsRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['product_id'] = isset($data['product_id']) ? $data['product_id'] : null;
         $this->container['description'] = isset($data['description']) ? $data['description'] : null;

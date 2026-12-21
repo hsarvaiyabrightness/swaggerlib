@@ -282,7 +282,7 @@ class GetShippingRateResponseRate implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['rate_id'] = isset($data['rate_id']) ? $data['rate_id'] : null;
         $this->container['service_code'] = isset($data['service_code']) ? $data['service_code'] : null;

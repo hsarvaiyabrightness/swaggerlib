@@ -182,7 +182,7 @@ class SubmitParcelRequest implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['quote_id'] = isset($data['quote_id']) ? $data['quote_id'] : null;
         $this->container['service_level'] = isset($data['service_level']) ? $data['service_level'] : null;

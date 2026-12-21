@@ -177,7 +177,7 @@ class ServiceConfigItem implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['config_item_id'] = isset($data['config_item_id']) ? $data['config_item_id'] : null;
         $this->container['selected_value'] = isset($data['selected_value']) ? $data['selected_value'] : null;

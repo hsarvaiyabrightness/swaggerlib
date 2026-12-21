@@ -182,7 +182,7 @@ class ConfigStage implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['wizard_step_description'] = isset($data['wizard_step_description']) ? $data['wizard_step_description'] : null;
         $this->container['wizard_step_title'] = isset($data['wizard_step_title']) ? $data['wizard_step_title'] : null;

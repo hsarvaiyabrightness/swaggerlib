@@ -232,7 +232,7 @@ class OrderShipmentInfoResponseProduct implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['hs6code'] = isset($data['hs6code']) ? $data['hs6code'] : null;
         $this->container['commodity_code'] = isset($data['commodity_code']) ? $data['commodity_code'] : null;

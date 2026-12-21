@@ -187,7 +187,7 @@ class CancelShippingLabelResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['tracking_number'] = isset($data['tracking_number']) ? $data['tracking_number'] : null;
         $this->container['shipper_reference'] = isset($data['shipper_reference']) ? $data['shipper_reference'] : null;

@@ -182,7 +182,7 @@ class SkyPostalLiveRatesSettingsData implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['split_packages_countries'] = isset($data['split_packages_countries']) ? $data['split_packages_countries'] : null;
         $this->container['default_hs_code'] = isset($data['default_hs_code']) ? $data['default_hs_code'] : null;

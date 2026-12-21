@@ -187,7 +187,7 @@ class GetShippingServicesResponse implements ModelInterface, ArrayAccess
      * @param mixed[] $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(array $data = [])
     {
         $this->container['allowed_services'] = isset($data['allowed_services']) ? $data['allowed_services'] : null;
         $this->container['allowed_spring_clear'] = isset($data['allowed_spring_clear']) ? $data['allowed_spring_clear'] : null;
